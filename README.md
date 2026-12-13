@@ -12,8 +12,10 @@ $url is the url which gives response <br/>
 $body is the body of the request <br/>
 
 # Requirements
+conda config --add channels conda-forge <br/>
+conda config --set channel_priority strict <br/>
 
-python -m pip install -r requirements.txt 
+conda install --file requirements.txt <br/>
 
 
 
